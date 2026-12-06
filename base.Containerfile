@@ -88,7 +88,8 @@ RUN --mount=type=cache,id=dnf-$TARGETARCH$TARGETVARIANT,sharing=locked,target=/v
     xdg-utils \
     jq \
     zsh \
-    vim
+    vim \
+    git-lfs
 
 # Install gh-cli
 RUN --mount=type=cache,id=dnf-$TARGETARCH$TARGETVARIANT,sharing=locked,target=/var/cache/dnf \
