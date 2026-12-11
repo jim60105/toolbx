@@ -47,10 +47,6 @@ RUN --mount=type=cache,id=dnf-$TARGETARCH$TARGETVARIANT,sharing=locked,target=/v
 RUN --mount=type=cache,id=dnf-$TARGETARCH$TARGETVARIANT,sharing=locked,target=/var/cache/dnf \
     dnf -y install code
 
-# Install VSCode Insiders
-RUN --mount=type=cache,id=dnf-$TARGETARCH$TARGETVARIANT,sharing=locked,target=/var/cache/dnf \
-    dnf -y install code-insiders
-
 # Icons from https://github.com/dhanishgajjar/vscode-icons
 COPY --chown=$UID:0 --chmod=775 vscode/icons /usr/share/icons
 
